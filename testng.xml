@@ -1,0 +1,28 @@
+<suite name="Parabank Suite" parallel="false">
+	<listeners>
+		<listener class-name="com.parabank.framework.ExtentTestNGListener" />
+	</listeners>
+	<test name="Registration and Login" parallel="false" preserve-order="true">
+		<classes>
+			<class name="com.parabank.tests.RegistrationTest" />
+			<class name="com.parabank.tests.LoginTest" />
+		</classes>
+	</test>
+	<test name="Open Account" parallel="false">
+		<classes>
+			<class name="com.parabank.tests.OpenAccountTest" />
+		</classes>
+	</test>
+	<test name="Loan and Fund Transfer Workflow" parallel="false"
+		preserve-order="true">
+		<classes>
+			<class name="com.parabank.tests.LoanTest" />
+			<class name="com.parabank.tests.TransferFundsTest" />
+		</classes>
+	</test>
+	<test name="Transaction History" parallel="false">
+		<classes>
+			<class name="com.parabank.tests.TransactionsTest" />
+		</classes>
+	</test>
+</suite>

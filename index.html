@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Parabank_Suite" class="navigator-link">
+              <span class="suite-name border-skipped">Parabank Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Parabank_Suite" class="navigator-link ">
+                    <span>C:\Users\WINDOWS\eclipse-workspace\ParaBank\capstoneparabank\capstone-demo\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Parabank_Suite" class="navigator-link ">
+                    <span class="test-stats">4 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Parabank_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Parabank_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Parabank_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Parabank_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Parabank_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">12 methods,  1 skipped,  11 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title skipped">Skipped methods</span>
+                    <span class="show-or-hide-methods skipped">
+                      <a href="#" panel-name="suite-Parabank_Suite" class="hide-methods skipped suite-Parabank_Suite"> (hide)</a> <!-- hide-methods skipped suite-Parabank_Suite -->
+                      <a href="#" panel-name="suite-Parabank_Suite" class="show-methods skipped suite-Parabank_Suite"> (show)</a> <!-- show-methods skipped suite-Parabank_Suite -->
+                    </span>
+                    <div class="method-list-content skipped suite-Parabank_Suite">
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_Suite" title="com.parabank.tests.LoginTest" class="method navigator-link" hash-for-method="tc05_loginWithInvalidCredentials">tc05_loginWithInvalidCredentials</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content skipped suite-Parabank_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Parabank_Suite" class="hide-methods passed suite-Parabank_Suite"> (hide)</a> <!-- hide-methods passed suite-Parabank_Suite -->
+                      <a href="#" panel-name="suite-Parabank_Suite" class="show-methods passed suite-Parabank_Suite"> (show)</a> <!-- show-methods passed suite-Parabank_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Parabank_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_Suite" title="com.parabank.tests.RegistrationTest" class="method navigator-link" hash-for-method="tc01_registerWithValidDetails">tc01_registerWithValidDetails</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_Suite" title="com.parabank.tests.RegistrationTest" class="method navigator-link" hash-for-method="tc02_registerWithExistingUsername">tc02_registerWithExistingUsername</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_Suite" title="com.parabank.tests.RegistrationTest" class="method navigator-link" hash-for-method="tc03_registerWithMissingFields">tc03_registerWithMissingFields</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_Suite" title="com.parabank.tests.LoginTest" class="method navigator-link" hash-for-method="tc04_loginWithValidCredentials">tc04_loginWithValidCredentials</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_Suite" title="com.parabank.tests.LoginTest" class="method navigator-link" hash-for-method="tc06_loginWithEmptyFields">tc06_loginWithEmptyFields</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_Suite" title="com.parabank.tests.OpenAccountTest" class="method navigator-link" hash-for-method="tc07_openNewCheckingAccount">tc07_openNewCheckingAccount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_Suite" title="com.parabank.tests.OpenAccountTest" class="method navigator-link" hash-for-method="tc08_openNewSavingsAccount">tc08_openNewSavingsAccount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_Suite" title="com.parabank.tests.LoanTest" class="method navigator-link" hash-for-method="tc09_applyLoanEligibleAmount">tc09_applyLoanEligibleAmount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_Suite" title="com.parabank.tests.LoanTest" class="method navigator-link" hash-for-method="tc10_applyLoanIneligibleAmount">tc10_applyLoanIneligibleAmount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_Suite" title="com.parabank.tests.TransferFundsTest" class="method navigator-link" hash-for-method="tc11_transferFundsFromLoanToSavings">tc11_transferFundsFromLoanToSavings</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Parabank_Suite" title="com.parabank.tests.TransactionsTest" class="method navigator-link" hash-for-method="tc13_validateTransactionHistoryFlow">tc13_validateTransactionHistoryFlow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Parabank_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Parabank_Suite" class="panel Parabank_Suite">
+          <div class="suite-Parabank_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.parabank.tests.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc05_loginWithInvalidCredentials">
+                  </a> <!-- tc05_loginWithInvalidCredentials -->
+                  <span class="method-name">tc05_loginWithInvalidCredentials</span>
+                  <div class="stack-trace">org.testng.SkipException: Skipped because ParaBank demo site allows invalid login. Test not executable.
+	at com.parabank.tests.LoginTest.tc05_loginWithInvalidCredentials(LoginTest.java:25)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Parabank_Suite-class-skipped -->
+          <div class="suite-Parabank_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.parabank.tests.LoanTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc09_applyLoanEligibleAmount">
+                  </a> <!-- tc09_applyLoanEligibleAmount -->
+                  <span class="method-name">tc09_applyLoanEligibleAmount</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc10_applyLoanIneligibleAmount">
+                  </a> <!-- tc10_applyLoanIneligibleAmount -->
+                  <span class="method-name">tc10_applyLoanIneligibleAmount</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Parabank_Suite-class-passed -->
+          <div class="suite-Parabank_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.parabank.tests.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc04_loginWithValidCredentials">
+                  </a> <!-- tc04_loginWithValidCredentials -->
+                  <span class="method-name">tc04_loginWithValidCredentials</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc06_loginWithEmptyFields">
+                  </a> <!-- tc06_loginWithEmptyFields -->
+                  <span class="method-name">tc06_loginWithEmptyFields</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Parabank_Suite-class-passed -->
+          <div class="suite-Parabank_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.parabank.tests.TransactionsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc13_validateTransactionHistoryFlow">
+                  </a> <!-- tc13_validateTransactionHistoryFlow -->
+                  <span class="method-name">tc13_validateTransactionHistoryFlow</span>
+                  <em>
+(Validate transaction history page is accessible)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Parabank_Suite-class-passed -->
+          <div class="suite-Parabank_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.parabank.tests.TransferFundsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc11_transferFundsFromLoanToSavings">
+                  </a> <!-- tc11_transferFundsFromLoanToSavings -->
+                  <span class="method-name">tc11_transferFundsFromLoanToSavings</span>
+                  <em>
+(Transfer funds from Loan account to Savings account)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Parabank_Suite-class-passed -->
+          <div class="suite-Parabank_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.parabank.tests.OpenAccountTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc07_openNewCheckingAccount">
+                  </a> <!-- tc07_openNewCheckingAccount -->
+                  <span class="method-name">tc07_openNewCheckingAccount</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc08_openNewSavingsAccount">
+                  </a> <!-- tc08_openNewSavingsAccount -->
+                  <span class="method-name">tc08_openNewSavingsAccount</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Parabank_Suite-class-passed -->
+          <div class="suite-Parabank_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.parabank.tests.RegistrationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc01_registerWithValidDetails">
+                  </a> <!-- tc01_registerWithValidDetails -->
+                  <span class="method-name">tc01_registerWithValidDetails</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc02_registerWithExistingUsername">
+                  </a> <!-- tc02_registerWithExistingUsername -->
+                  <span class="method-name">tc02_registerWithExistingUsername</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc03_registerWithMissingFields">
+                  </a> <!-- tc03_registerWithMissingFields -->
+                  <span class="method-name">tc03_registerWithMissingFields</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Parabank_Suite-class-passed -->
+        </div> <!-- panel Parabank_Suite -->
+        <div panel-name="test-xml-Parabank_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\WINDOWS\eclipse-workspace\ParaBank\capstoneparabank\capstone-demo\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Parabank Suite&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.parabank.framework.ExtentTestNGListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Registration and Login&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.parabank.tests.RegistrationTest&quot;/&gt;
+      &lt;class name=&quot;com.parabank.tests.LoginTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Registration and Login --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Open Account&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.parabank.tests.OpenAccountTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Open Account --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Loan and Fund Transfer Workflow&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.parabank.tests.LoanTest&quot;/&gt;
+      &lt;class name=&quot;com.parabank.tests.TransferFundsTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Loan and Fund Transfer Workflow --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Transaction History&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.parabank.tests.TransactionsTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Transaction History --&gt;
+&lt;/suite&gt; &lt;!-- Parabank Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Parabank_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Parabank Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Registration and Login (2 classes)</span>
+              </li>
+              <li>
+                <span class="test-name">Open Account (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Loan and Fund Transfer Workflow (2 classes)</span>
+              </li>
+              <li>
+                <span class="test-name">Transaction History (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Parabank_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Parabank Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Parabank_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Parabank Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Parabank_Suite');
+function tableData_Parabank_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(12);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'tc07_openNewCheckingAccount')
+data.setCell(0, 2, 'com.parabank.tests.OpenAccountTest')
+data.setCell(0, 3, 44422);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'tc11_transferFundsFromLoanToSavings')
+data.setCell(1, 2, 'com.parabank.tests.TransferFundsTest')
+data.setCell(1, 3, 16099);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'tc13_validateTransactionHistoryFlow')
+data.setCell(2, 2, 'com.parabank.tests.TransactionsTest')
+data.setCell(2, 3, 9379);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'tc08_openNewSavingsAccount')
+data.setCell(3, 2, 'com.parabank.tests.OpenAccountTest')
+data.setCell(3, 3, 8300);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'tc02_registerWithExistingUsername')
+data.setCell(4, 2, 'com.parabank.tests.RegistrationTest')
+data.setCell(4, 3, 7981);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'tc09_applyLoanEligibleAmount')
+data.setCell(5, 2, 'com.parabank.tests.LoanTest')
+data.setCell(5, 3, 5479);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'tc01_registerWithValidDetails')
+data.setCell(6, 2, 'com.parabank.tests.RegistrationTest')
+data.setCell(6, 3, 5473);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'tc10_applyLoanIneligibleAmount')
+data.setCell(7, 2, 'com.parabank.tests.LoanTest')
+data.setCell(7, 3, 5354);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'tc04_loginWithValidCredentials')
+data.setCell(8, 2, 'com.parabank.tests.LoginTest')
+data.setCell(8, 3, 5257);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'tc06_loginWithEmptyFields')
+data.setCell(9, 2, 'com.parabank.tests.LoginTest')
+data.setCell(9, 3, 4572);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'tc03_registerWithMissingFields')
+data.setCell(10, 2, 'com.parabank.tests.RegistrationTest')
+data.setCell(10, 3, 2076);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'tc05_loginWithInvalidCredentials')
+data.setCell(11, 2, 'com.parabank.tests.LoginTest')
+data.setCell(11, 3, 7);
+window.suiteTableData['Parabank_Suite']= { tableData: data, tableDiv: 'times-div-Parabank_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-Parabank_Suite">
+              </div> <!-- times-div-Parabank_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Parabank_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Parabank Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Parabank_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Parabank_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.parabank.tests.RegistrationTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc01_registerWithValidDetails</span>
+                <span class="method-start">8991 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">14481 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">14869 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc02_registerWithExistingUsername</span>
+                <span class="method-start">16461 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">24449 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">24675 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc03_registerWithMissingFields</span>
+                <span class="method-start">31596 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">33678 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.parabank.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">33928 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc04_loginWithValidCredentials</span>
+                <span class="method-start">35945 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">41212 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">41457 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc05_loginWithInvalidCredentials</span>
+                <span class="method-start">49645 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">49654 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">49920 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc06_loginWithEmptyFields</span>
+                <span class="method-start">52036 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">56613 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.parabank.tests.OpenAccountTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">57318 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc07_openNewCheckingAccount</span>
+                <span class="method-start">59220 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">103644 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">103916 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc08_openNewSavingsAccount</span>
+                <span class="method-start">105901 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">114202 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.parabank.tests.LoanTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">114460 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc09_applyLoanEligibleAmount</span>
+                <span class="method-start">116479 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">121958 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">122263 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc10_applyLoanIneligibleAmount</span>
+                <span class="method-start">124350 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">129715 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.parabank.tests.TransferFundsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">129974 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc11_transferFundsFromLoanToSavings</span>
+                <span class="method-start">131957 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">148059 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.parabank.tests.TransactionsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">148428 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc13_validateTransactionHistoryFlow</span>
+                <span class="method-start">150461 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">159843 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

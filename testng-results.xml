@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="11" failed="0" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-07T16:32:02 IST" name="Parabank Suite" finished-at="2025-09-07T16:34:43 IST" duration-ms="160308">
+    <groups>
+    </groups>
+    <test started-at="2025-09-07T16:32:02 IST" name="Registration and Login" finished-at="2025-09-07T16:32:59 IST" duration-ms="56912">
+      <class name="com.parabank.tests.RegistrationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.tests.RegistrationTest@1c9b0314]" started-at="2025-09-07T16:32:03 IST" name="setUp" finished-at="2025-09-07T16:32:12 IST" duration-ms="8983" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc01_registerWithValidDetails()[pri:1, instance:com.parabank.tests.RegistrationTest@1c9b0314]" started-at="2025-09-07T16:32:12 IST" name="tc01_registerWithValidDetails" finished-at="2025-09-07T16:32:17 IST" duration-ms="5473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_registerWithValidDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.parabank.tests.RegistrationTest@1c9b0314]" started-at="2025-09-07T16:32:17 IST" name="tearDown" finished-at="2025-09-07T16:32:17 IST" duration-ms="382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.tests.RegistrationTest@1c9b0314]" started-at="2025-09-07T16:32:17 IST" name="setUp" finished-at="2025-09-07T16:32:19 IST" duration-ms="1592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc02_registerWithExistingUsername()[pri:2, instance:com.parabank.tests.RegistrationTest@1c9b0314]" started-at="2025-09-07T16:32:19 IST" name="tc02_registerWithExistingUsername" finished-at="2025-09-07T16:32:27 IST" duration-ms="7981" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_registerWithExistingUsername -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.parabank.tests.RegistrationTest@1c9b0314]" started-at="2025-09-07T16:32:27 IST" name="tearDown" finished-at="2025-09-07T16:32:27 IST" duration-ms="226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.tests.RegistrationTest@1c9b0314]" started-at="2025-09-07T16:32:27 IST" name="setUp" finished-at="2025-09-07T16:32:34 IST" duration-ms="6921" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc03_registerWithMissingFields()[pri:3, instance:com.parabank.tests.RegistrationTest@1c9b0314]" started-at="2025-09-07T16:32:34 IST" name="tc03_registerWithMissingFields" finished-at="2025-09-07T16:32:36 IST" duration-ms="2076" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc03_registerWithMissingFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.parabank.tests.RegistrationTest@1c9b0314]" started-at="2025-09-07T16:32:36 IST" name="tearDown" finished-at="2025-09-07T16:32:36 IST" duration-ms="246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.tests.RegistrationTest -->
+      <class name="com.parabank.tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.tests.LoginTest@3e78b6a5]" started-at="2025-09-07T16:32:36 IST" name="setUp" finished-at="2025-09-07T16:32:38 IST" duration-ms="2015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc04_loginWithValidCredentials()[pri:1, instance:com.parabank.tests.LoginTest@3e78b6a5]" started-at="2025-09-07T16:32:38 IST" name="tc04_loginWithValidCredentials" finished-at="2025-09-07T16:32:44 IST" duration-ms="5257" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc04_loginWithValidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.parabank.tests.LoginTest@3e78b6a5]" started-at="2025-09-07T16:32:44 IST" name="tearDown" finished-at="2025-09-07T16:32:44 IST" duration-ms="245" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.tests.LoginTest@3e78b6a5]" started-at="2025-09-07T16:32:44 IST" name="setUp" finished-at="2025-09-07T16:32:52 IST" duration-ms="8188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc05_loginWithInvalidCredentials()[pri:2, instance:com.parabank.tests.LoginTest@3e78b6a5]" started-at="2025-09-07T16:32:52 IST" name="tc05_loginWithInvalidCredentials" finished-at="2025-09-07T16:32:52 IST" duration-ms="7" status="SKIP">
+          <exception class="org.testng.SkipException">
+            <message>
+              <![CDATA[Skipped because ParaBank demo site allows invalid login. Test not executable.]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.SkipException: Skipped because ParaBank demo site allows invalid login. Test not executable.
+at com.parabank.tests.LoginTest.tc05_loginWithInvalidCredentials(LoginTest.java:25)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.SkipException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc05_loginWithInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.parabank.tests.LoginTest@3e78b6a5]" started-at="2025-09-07T16:32:52 IST" name="tearDown" finished-at="2025-09-07T16:32:52 IST" duration-ms="264" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.tests.LoginTest@3e78b6a5]" started-at="2025-09-07T16:32:52 IST" name="setUp" finished-at="2025-09-07T16:32:55 IST" duration-ms="2114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc06_loginWithEmptyFields()[pri:3, instance:com.parabank.tests.LoginTest@3e78b6a5]" started-at="2025-09-07T16:32:55 IST" name="tc06_loginWithEmptyFields" finished-at="2025-09-07T16:32:59 IST" duration-ms="4572" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc06_loginWithEmptyFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.parabank.tests.LoginTest@3e78b6a5]" started-at="2025-09-07T16:32:59 IST" name="tearDown" finished-at="2025-09-07T16:32:59 IST" duration-ms="227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.tests.LoginTest -->
+    </test> <!-- Registration and Login -->
+    <test started-at="2025-09-07T16:33:00 IST" name="Open Account" finished-at="2025-09-07T16:33:57 IST" duration-ms="57101">
+      <class name="com.parabank.tests.OpenAccountTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.tests.OpenAccountTest@478db956]" started-at="2025-09-07T16:33:00 IST" name="setUp" finished-at="2025-09-07T16:33:02 IST" duration-ms="1900" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc07_openNewCheckingAccount()[pri:1, instance:com.parabank.tests.OpenAccountTest@478db956]" started-at="2025-09-07T16:33:02 IST" name="tc07_openNewCheckingAccount" finished-at="2025-09-07T16:33:46 IST" duration-ms="44422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc07_openNewCheckingAccount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.parabank.tests.OpenAccountTest@478db956]" started-at="2025-09-07T16:33:46 IST" name="tearDown" finished-at="2025-09-07T16:33:46 IST" duration-ms="272" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.tests.OpenAccountTest@478db956]" started-at="2025-09-07T16:33:46 IST" name="setUp" finished-at="2025-09-07T16:33:48 IST" duration-ms="1984" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc08_openNewSavingsAccount()[pri:2, instance:com.parabank.tests.OpenAccountTest@478db956]" started-at="2025-09-07T16:33:48 IST" name="tc08_openNewSavingsAccount" finished-at="2025-09-07T16:33:57 IST" duration-ms="8300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc08_openNewSavingsAccount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.parabank.tests.OpenAccountTest@478db956]" started-at="2025-09-07T16:33:57 IST" name="tearDown" finished-at="2025-09-07T16:33:57 IST" duration-ms="212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.tests.OpenAccountTest -->
+    </test> <!-- Open Account -->
+    <test started-at="2025-09-07T16:33:57 IST" name="Loan and Fund Transfer Workflow" finished-at="2025-09-07T16:34:31 IST" duration-ms="33921">
+      <class name="com.parabank.tests.TransferFundsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.tests.TransferFundsTest@64ec96c6]" started-at="2025-09-07T16:34:12 IST" name="setUp" finished-at="2025-09-07T16:34:14 IST" duration-ms="1983" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc11_transferFundsFromLoanToSavings()[pri:1, instance:com.parabank.tests.TransferFundsTest@64ec96c6]" started-at="2025-09-07T16:34:14 IST" name="tc11_transferFundsFromLoanToSavings" description="Transfer funds from Loan account to Savings account" finished-at="2025-09-07T16:34:31 IST" duration-ms="16099" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc11_transferFundsFromLoanToSavings -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.parabank.tests.TransferFundsTest@64ec96c6]" started-at="2025-09-07T16:34:31 IST" name="tearDown" finished-at="2025-09-07T16:34:31 IST" duration-ms="320" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.tests.TransferFundsTest -->
+      <class name="com.parabank.tests.LoanTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.tests.LoanTest@19b843ba]" started-at="2025-09-07T16:33:57 IST" name="setUp" finished-at="2025-09-07T16:33:59 IST" duration-ms="2019" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc09_applyLoanEligibleAmount()[pri:1, instance:com.parabank.tests.LoanTest@19b843ba]" started-at="2025-09-07T16:33:59 IST" name="tc09_applyLoanEligibleAmount" finished-at="2025-09-07T16:34:04 IST" duration-ms="5479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc09_applyLoanEligibleAmount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.parabank.tests.LoanTest@19b843ba]" started-at="2025-09-07T16:34:04 IST" name="tearDown" finished-at="2025-09-07T16:34:05 IST" duration-ms="305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.tests.LoanTest@19b843ba]" started-at="2025-09-07T16:34:05 IST" name="setUp" finished-at="2025-09-07T16:34:07 IST" duration-ms="2086" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc10_applyLoanIneligibleAmount()[pri:2, instance:com.parabank.tests.LoanTest@19b843ba]" started-at="2025-09-07T16:34:07 IST" name="tc10_applyLoanIneligibleAmount" finished-at="2025-09-07T16:34:12 IST" duration-ms="5354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc10_applyLoanIneligibleAmount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.parabank.tests.LoanTest@19b843ba]" started-at="2025-09-07T16:34:12 IST" name="tearDown" finished-at="2025-09-07T16:34:12 IST" duration-ms="259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.tests.LoanTest -->
+    </test> <!-- Loan and Fund Transfer Workflow -->
+    <test started-at="2025-09-07T16:34:31 IST" name="Transaction History" finished-at="2025-09-07T16:34:43 IST" duration-ms="11808">
+      <class name="com.parabank.tests.TransactionsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.parabank.tests.TransactionsTest@6f8e8894]" started-at="2025-09-07T16:34:31 IST" name="setUp" finished-at="2025-09-07T16:34:33 IST" duration-ms="2033" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc13_validateTransactionHistoryFlow()[pri:1, instance:com.parabank.tests.TransactionsTest@6f8e8894]" started-at="2025-09-07T16:34:33 IST" name="tc13_validateTransactionHistoryFlow" description="Validate transaction history page is accessible" finished-at="2025-09-07T16:34:42 IST" duration-ms="9379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc13_validateTransactionHistoryFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.parabank.tests.TransactionsTest@6f8e8894]" started-at="2025-09-07T16:34:42 IST" name="tearDown" finished-at="2025-09-07T16:34:43 IST" duration-ms="393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.parabank.tests.TransactionsTest -->
+    </test> <!-- Transaction History -->
+  </suite> <!-- Parabank Suite -->
+</testng-results>
